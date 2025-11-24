@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdalati Khalifa - AI & Data Analytics Specialist</title>
+    <link rel="icon" href="favicon.ico">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Global Styles & Variables */
+        :root {
+            --color-black: #000000;
+            --color-white: #FFFFFF;
+            --color-blue: #007AFF;
+            --font-poppins: 'Poppins', sans-serif;
+            --font-roboto: 'Roboto', sans-serif;
+        }
+        body {
+            font-family: var(--font-roboto);
+            margin: 0;
+            padding: 0;
+            color: var(--color-black);
+            background-color: var(--color-white);
+            scroll-behavior: smooth;
+        }
+        section {
+            padding: 100px 5%;
+            text-align: center;
+        }
+        h1, h2 {
+            font-family: var(--font-poppins);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        a {
+            text-decoration: none;
+            color: var(--color-blue);
+            transition: color 0.3s;
+        }
+        a:hover {
+            color: #4da5ff; /* Lighter Blue */
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* --- PLACEHOLDER STYLES --- */
+        /* Logo Placeholder */
+        .logo-placeholder {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--color-white);
+            /* To simulate the look of the high-contrast logo */
+            display: inline-block;
+            padding: 5px 0;
+        }
+        /* Image Placeholder */
+          .profile-photo {
+            /* If you are using an IMG tag, the height/width must be set on the img */
+            width: 150px; 
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover; /* Ensures image fills the circle neatly */
+            margin: 0 auto 30px;
+            display: block;
+            border: 4px solid var(--color-blue); /* Subtle blue border */
+        }
+        /* -------------------------- */
+
+
+        /* 1. Header & Navigation */
+        header {
+            background-color: var(--color-black);
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav a {
+            color: var(--color-white);
+            margin-left: 20px;
+            font-family: var(--font-poppins);
+            font-size: 14px;
+        }
+        nav a:hover {
+            color: var(--color-blue);
+        }
+
+        /* 1. Hero Section */
+        #hero {
+            background-color: var(--color-black);
+            color: var(--color-white);
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        #hero h1 {
+            font-size: 4em;
+            margin-bottom: 0.1em;
+            line-height: 1;
+        }
+        #hero h2 {
+            color: var(--color-blue);
+            font-size: 1.5em;
+            margin-top: 0;
+            font-weight: 600;
+        }
+        #hero p {
+            max-width: 700px;
+            margin: 20px auto 40px;
+            line-height: 1.6;
+            font-size: 1.1em;
+        }
+        .cta-buttons a {
+            font-family: var(--font-poppins);
+            padding: 12px 25px;
+            border: 2px solid var(--color-blue);
+            border-radius: 5px;
+            margin: 0 10px;
+            font-weight: 700;
+            transition: all 0.3s;
+        }
+        .cta-buttons .primary {
+            background-color: var(--color-blue);
+            color: var(--color-white);
+        }
+        .cta-buttons .primary:hover {
+            background-color: #0066cc;
+        }
+        .cta-buttons .secondary {
+            background: transparent;
+            color: var(--color-blue);
+        }
+        .cta-buttons .secondary:hover {
+            background-color: var(--color-blue);
+            color: var(--color-white);
+        }
+
+        /* (Rest of the CSS from sections 2, 3, 4, 5 remains the same) */
+        
+        /* 2. Key Skills Section */
+        #skills h2 {
+            margin-bottom: 50px;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            text-align: left;
+        }
+        .skill-group h3 {
+            color: var(--color-blue);
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+        .skill-pill {
+            display: inline-block;
+            background-color: var(--color-white);
+            color: var(--color-black);
+            border: 1px solid var(--color-black);
+            padding: 8px 15px;
+            margin: 5px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-family: var(--font-roboto);
+        }
+
+        /* 3. Projects Section */
+        #projects {
+            background-color: var(--color-black);
+            color: var(--color-white);
+        }
+        #projects h2 {
+            color: var(--color-white);
+            margin-bottom: 50px;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            text-align: left;
+        }
+        .project-card {
+            background-color: #1a1a1a;
+            padding: 30px;
+            border-radius: 8px;
+        }
+        .project-card h3 {
+            color: var(--color-blue);
+            font-size: 1.4em;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        .project-card p {
+            font-size: 0.95em;
+            margin-bottom: 20px;
+        }
+        .project-card .links a {
+            margin-right: 15px;
+        }
+
+        /* 4. Experience & Education */
+        #experience h2 {
+            margin-bottom: 50px;
+        }
+        .timeline-item {
+            display: flex;
+            align-items: flex-start;
+            text-align: left;
+            margin-bottom: 30px;
+            padding-left: 50px;
+            position: relative;
+        }
+        .timeline-item h3 {
+            color: var(--color-blue);
+            font-size: 1.2em;
+            margin-top: 0;
+            margin-bottom: 5px;
+        }
+        .timeline-marker {
+            width: 15px;
+            height: 15px;
+            background-color: var(--color-blue);
+            border-radius: 50%;
+            position: absolute;
+            left: 0;
+            top: 5px;
+        }
+        .education-block {
+            margin-top: 50px;
+            text-align: left;
+            padding-left: 50px;
+        }
+        .gpa {
+            font-weight: 700;
+            color: var(--color-blue);
+        }
+
+        /* 5. Contact Section */
+        footer {
+            background-color: var(--color-black);
+            color: var(--color-white);
+            padding: 80px 5%;
+        }
+        footer h2 {
+            color: var(--color-white);
+            font-size: 2em;
+            margin-bottom: 40px;
+        }
+        .social-links a {
+            font-size: 1.1em;
+            margin: 0 15px;
+            color: var(--color-white);
+        }
+        .social-links a:hover {
+            color: var(--color-blue);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            #hero h1 {
+                font-size: 3em;
+            }
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+            .cta-buttons a {
+                display: block;
+                margin: 15px auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <!-- LOGO PLACEHOLDER -->
+<img src="logo.png" alt="AK Logo" style="height: 30px;">
+        <!-- /LOGO PLACEHOLDER -->
+        <nav>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- 1. The Hero Section -->
+    <section id="hero">
+        <div class="container">
+            <!-- IMAGE PLACEHOLDER -->
+<img src="image.jpg" alt="Abdalati Khalifa Headshot" class="profile-photo">
+            <h1>ABDALATI KHALIFA</h1>
+            <h2>AI & Data Analytics Specialist</h2>
+            <p>Computer Science graduate with published research on object detection in an IEEE-sponsored conference. Currently focused on building expertise in AI and data analytics, driven by a passion to deliver technical solutions.</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="primary">View Key Projects</a>
+                <a href="http://linkedin.com/in/abdalati-khalifa" target="_blank" class="secondary">Connect on LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Key Skills Section -->
+    <!-- Content for this section is the same as before -->
+    <section id="skills">
+        <div class="container">
+            <h2>TECHNICAL TOOLKIT</h2>
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <h3>Data & AI Expertise</h3>
+                    <span class="skill-pill">Python</span>
+                    <span class="skill-pill">SQL</span>
+                    <span class="skill-pill">Excel</span>
+                    <span class="skill-pill">Deep Learning</span>
+                    <span class="skill-pill">Image Processing</span>
+                </div>
+                <div class="skill-group">
+                    <h3>Core Development</h3>
+                    <span class="skill-pill">Java (OOP, Data Structures)</span>
+                    <span class="skill-pill">HTML, CSS, JavaScript</span>
+                    <span class="skill-pill">Linux</span>
+                    <span class="skill-pill">Software Design</span>
+                    <span class="skill-pill">C++ Basics</span>
+                </div>
+                <div class="skill-group">
+                    <h3>Professional Attributes</h3>
+                    <span class="skill-pill">Self-Learning</span>
+                    <span class="skill-pill">Problem Solving</span>
+                    <span class="skill-pill">Critical Thinking</span>
+                    <span class="skill-pill">Research Ability</span>
+                    <span class="skill-pill">Teamwork</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Projects Section -->
+    <!-- Content for this section is the same as before -->
+    <section id="projects">
+        <div class="container">
+            <h2>RESEARCH & CORE PROJECTS</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Face Mask Detection using YOLOv8</h3>
+                    <p>Conducted research and tested YOLOv8 on two datasets; presented at an IEEE co-sponsored conference (Graduation Project).</p>
+                    <div class="links">
+                        <a href="https://ieeexplore.ieee.org/document/11013718" target="_blank">View Paper</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Cleaning and Exploring dataset of Cafe Sales</h3>
+                    <p>A full data analysis project on café transactions, including cleaning, aggregation, and visualization using Python (Pandas, Matplotlib).</p>
+                    <div class="links">
+                        <a href="https://github.com/Abdalati-k/Cleaning-and-Exploring-dataset-of-Cafe-Sales" 
+                        target="_blank">View Project</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Modern Frontend Game Page</h3>
+                    <p>Designed a responsive single-page website using HTML, CSS, and JavaScript, featuring a dynamic light/dark mode theme switcher.</p>
+                    <div class="links">
+                        <a href="https://abdalati-k.github.io/Modern-Frontend-Game-Page/#hash-detalis" 
+                        target="_blank">View Page</a>
+                        <a href="https://github.com/Abdalati-k/Modern-Frontend-Game-Page" target="_blank">View Code</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Numerical Interpolation: Lagrange and Newton's Methods</h3>
+                    <p>Implemented structured Java code for Newton Forward and Lagrange interpolation methods to estimate values from user-entered data.</p>
+                    <div class="links">
+                        <a href="https://github.com/Abdalati-k/Numerical-Interpolation-Lagrange-and-Newton-s-Methods" 
+                        target="_blank">View Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Experience & Education Section -->
+    <!-- Content for this section is the same as before -->
+    <section id="experience">
+        <div class="container">
+            <h2>EXPERIENCE & EDUCATION</h2>
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div>
+                    <h3>Trainee | AI and Data Analytics Track</h3>
+                    <p>TGP 2025, Oct - Currently</p>
+                    <p>Participating in an intensive 18-week full-time program, applying analytical and technical skills to real-world projects under the mentorship of experienced professionals.</p>
+                </div>
+            </div>
+
+            <div class="education-block">
+                <h3>Bachelor's Degree in Information Technology</h3>
+                <p>University of Benghazi (2021 Mar - 2025 Feb)</p>
+                <p class="gpa">Graduated with a cumulative GPA of 3.39</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Footer / Contact Section -->
+    <!-- Content for this section is the same as before -->
+    <footer id="contact">
+        <div class="container">
+            <h2>LET'S BUILD THE FUTURE TOGETHER</h2>
+            <div class="social-links">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abdalati.khalifa.k@gmail.com" target="_blank">Email: abdalati.khalifa.k@gmail.com</a> |
+                <a href="http://linkedin.com/in/abdalati-khalifa" target="_blank">LinkedIn</a> |
+                <a href="https://github.com/Abdalati-k" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
