@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abdalati Khalifa - AI & Data Analytics Specialist</title>
+    <title>Abdalati Khalifa | IT Support, AI &amp; Data Analytics</title>
+    <meta name="description" content="Abdalati Khalifa’s portfolio: IT support experience, published computer vision research, and data analytics projects.">
     <link rel="icon" href="favicon.ico">
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
@@ -223,6 +224,7 @@
             margin-top: 0;
             margin-bottom: 5px;
         }
+        .experience-details { line-height: 1.55; }
         .timeline-marker {
             width: 15px;
             height: 15px;
@@ -263,6 +265,17 @@
         }
 
         /* Responsive Design */
+        section[id], footer[id] { scroll-margin-top: 6rem; }
+        a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+        #hero h1 { overflow-wrap: anywhere; }
+        .skills-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+        @media (max-width: 520px) {
+            header { padding: 12px 5%; align-items: flex-start; gap: 10px; }
+            nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px 14px; }
+            nav a { margin-left: 0; }
+            section { padding: 70px 5%; }
+            .social-links { overflow-wrap: anywhere; }
+        }
         @media (max-width: 768px) {
             #hero h1 {
                 font-size: 3em;
@@ -282,7 +295,7 @@
     <!-- Header & Navigation -->
     <header>
         <!-- LOGO PLACEHOLDER -->
-<img src="logo.png" alt="AK Logo" style="height: 30px;">
+<a href="#hero" aria-label="Back to top"><img src="logo.png" alt="AK Logo" width="30" height="30" style="object-fit: contain;"></a>
         <!-- /LOGO PLACEHOLDER -->
         <nav>
             <a href="#skills">Skills</a>
@@ -298,77 +311,129 @@
             <!-- IMAGE PLACEHOLDER -->
 <img src="image.jpg" alt="Abdalati Khalifa Headshot" class="profile-photo">
             <h1>ABDALATI KHALIFA</h1>
-            <h2>AI & Data Analytics Specialist</h2>
-            <p>Computer Science graduate with published research on object detection in an IEEE-sponsored conference. Currently focused on building expertise in AI and data analytics, driven by a passion to deliver technical solutions.</p>
+            <h2>IT Support · AI &amp; Data Analytics</h2>
+            <p>Computer Science graduate. Experience in IT Support, AI and image processing, especially object detection, demonstrated through a published IEEE conference paper. Basic knowledge of Java, Python, and Linux. Completed the Tatweer Graduate Development Program (AI and Data Analytics track), gaining knowledge in AI and data analysis. Passionate about continuing to grow and becoming an expert in the field.</p>
             <div class="cta-buttons">
                 <a href="#projects" class="primary">View Key Projects</a>
-                <a href="http://linkedin.com/in/abdalati-khalifa" target="_blank" class="secondary">Connect on LinkedIn</a>
+                <a href="https://linkedin.com/in/abdalati-khalifa" target="_blank" rel="noopener noreferrer" class="secondary">Connect on LinkedIn</a>
             </div>
         </div>
     </section>
 
     <!-- 2. Key Skills Section -->
-    <!-- Content for this section is the same as before -->
     <section id="skills">
         <div class="container">
             <h2>TECHNICAL TOOLKIT</h2>
             <div class="skills-grid">
                 <div class="skill-group">
-                    <h3>Data & AI Expertise</h3>
+                    <h3>IT Support</h3>
+                    <span class="skill-pill">Windows Troubleshooting and OS Installation</span>
+                    <span class="skill-pill">Device Configuration and Deployment</span>
+                    <span class="skill-pill">Routine Printer Troubleshooting</span>
+                    <span class="skill-pill">End-User Support</span>
+                    <span class="skill-pill">Software and Subscription Management</span>
+                </div>
+                <div class="skill-group">
+                    <h3>Data Analysis</h3>
                     <span class="skill-pill">Python</span>
+                    <span class="skill-pill">Power BI</span>
                     <span class="skill-pill">SQL</span>
                     <span class="skill-pill">Excel</span>
-                    <span class="skill-pill">Deep Learning</span>
-                    <span class="skill-pill">Image Processing</span>
                 </div>
                 <div class="skill-group">
-                    <h3>Core Development</h3>
+                    <h3>AI Engineering</h3>
+                    <span class="skill-pill">Supervised and Unsupervised Learning</span>
+                    <span class="skill-pill">LLMs</span>
+                </div>
+                <div class="skill-group">
+                    <h3>Programming</h3>
+                    <span class="skill-pill">Python (OOP, AI and data analysis)</span>
                     <span class="skill-pill">Java (OOP, Data Structures)</span>
-                    <span class="skill-pill">HTML, CSS, JavaScript</span>
-                    <span class="skill-pill">Linux</span>
-                    <span class="skill-pill">Software Design</span>
-                    <span class="skill-pill">C++ Basics</span>
+                    <span class="skill-pill">Basic C++</span>
+                    <span class="skill-pill">Basic ASP.NET</span>
                 </div>
                 <div class="skill-group">
-                    <h3>Professional Attributes</h3>
+                    <h3>Web Technologies</h3>
+                    <span class="skill-pill">HTML</span>
+                    <span class="skill-pill">CSS</span>
+                    <span class="skill-pill">Basic JavaScript</span>
+                </div>
+                <div class="skill-group">
+                    <h3>AI &amp; Image Processing</h3>
+                    <span class="skill-pill">Good knowledge of Deep Learning</span>
+                    <span class="skill-pill">Image Processing</span>
+                    <span class="skill-pill">Object Detection</span>
+                </div>
+                <div class="skill-group">
+                    <h3>Other Technical Skills</h3>
+                    <span class="skill-pill">Familiar with Software Design</span>
+                    <span class="skill-pill">Comfortable using Linux</span>
+                </div>
+                <div class="skill-group">
+                    <h3>Soft Skills</h3>
                     <span class="skill-pill">Self-Learning</span>
                     <span class="skill-pill">Problem Solving</span>
+                    <span class="skill-pill">Strong teamwork and individual work capabilities</span>
                     <span class="skill-pill">Critical Thinking</span>
+                    <span class="skill-pill">Adaptable to new technologies</span>
                     <span class="skill-pill">Research Ability</span>
-                    <span class="skill-pill">Teamwork</span>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- 3. Projects Section -->
-    <!-- Content for this section is the same as before -->
     <section id="projects">
         <div class="container">
             <h2>RESEARCH & CORE PROJECTS</h2>
             <div class="projects-grid">
                 <div class="project-card">
                     <h3>Face Mask Detection using YOLOv8</h3>
-                    <p>Conducted research and tested YOLOv8 on two datasets; presented at an IEEE co-sponsored conference (Graduation Project).</p>
+                    <p>Compared YOLOv8 models across two face-mask datasets, including one that distinguishes incorrectly worn masks. This graduation project was presented at ICIAA 2025 and published by IEEE.</p>
                     <div class="links">
-                        <a href="https://ieeexplore.ieee.org/document/11013718" target="_blank">View Paper</a>
+                        <a href="https://ieeexplore.ieee.org/document/11013718" target="_blank" rel="noopener noreferrer">View Paper</a>
                     </div>
                 </div>
                 <div class="project-card">
-                    <h3>Cleaning and Exploring dataset of Cafe Sales</h3>
+                    <h3>Café Sales Data Analysis</h3>
                     <p>A full data analysis project on café transactions, including cleaning, aggregation, and visualization using Python (Pandas, Matplotlib).</p>
                     <div class="links">
                         <a href="https://github.com/Abdalati-k/Cleaning-and-Exploring-dataset-of-Cafe-Sales" 
-                        target="_blank">View Project</a>
+                        target="_blank" rel="noopener noreferrer">View Project</a>
                     </div>
+                </div>
+                <div class="project-card">
+                    <h3>AdventureWorks Sales Dashboard</h3>
+                    <p>Built a Power BI report with a star-schema model and four dashboards covering sales performance, products, customers, and regions.</p>
+                    <div class="links">
+                        <a href="https://github.com/Abdalati-k/AdventureWorks-2015-2017-Power-BI-Report" target="_blank" rel="noopener noreferrer">View Power BI project</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Player Engagement Prediction</h3>
+                    <p>Compared XGBoost and a tuned Keras neural network to classify player engagement from gaming behavior data. The neural network reached 92.3% test accuracy.</p>
+                    <div class="links">
+                        <a href="https://github.com/Abdalati-k/Player-Engagement-Prediction-Deep-Learning-" target="_blank" rel="noopener noreferrer">View model and code</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Customer Segmentation with K-Means</h3>
+                    <p>Used feature engineering, scaling, and PCA before clustering customers into four groups based on spending and engagement patterns.</p>
+                    <div class="links">
+                        <a href="https://www.kaggle.com/code/abdalatikhalifa/customer-segmentation-using-k-means" target="_blank" rel="noopener noreferrer">View Kaggle notebook</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>TubeMind</h3>
+                    <p>Built a Streamlit assistant that answers questions about YouTube videos using their transcripts. It uses LlamaIndex and OpenAI models to ground responses in the video content.</p>
                 </div>
                 <div class="project-card">
                     <h3>Modern Frontend Game Page</h3>
                     <p>Designed a responsive single-page website using HTML, CSS, and JavaScript, featuring a dynamic light/dark mode theme switcher.</p>
                     <div class="links">
                         <a href="https://abdalati-k.github.io/Modern-Frontend-Game-Page/#hash-detalis" 
-                        target="_blank">View Page</a>
-                        <a href="https://github.com/Abdalati-k/Modern-Frontend-Game-Page" target="_blank">View Code</a>
+                        target="_blank" rel="noopener noreferrer">View Page</a>
+                        <a href="https://github.com/Abdalati-k/Modern-Frontend-Game-Page" target="_blank" rel="noopener noreferrer">View Code</a>
                     </div>
                 </div>
                 <div class="project-card">
@@ -376,7 +441,7 @@
                     <p>Implemented structured Java code for Newton Forward and Lagrange interpolation methods to estimate values from user-entered data.</p>
                     <div class="links">
                         <a href="https://github.com/Abdalati-k/Numerical-Interpolation-Lagrange-and-Newton-s-Methods" 
-                        target="_blank">View Code</a>
+                        target="_blank" rel="noopener noreferrer">View Code</a>
                     </div>
                 </div>
             </div>
@@ -384,36 +449,42 @@
     </section>
 
     <!-- 4. Experience & Education Section -->
-    <!-- Content for this section is the same as before -->
     <section id="experience">
         <div class="container">
             <h2>EXPERIENCE & EDUCATION</h2>
             <div class="timeline-item">
                 <div class="timeline-marker"></div>
                 <div>
-                    <h3>Trainee | AI and Data Analytics Track</h3>
-                    <p>TGP 2025, Oct - Currently</p>
-                    <p>Participating in an intensive 18-week full-time program, applying analytical and technical skills to real-world projects under the mentorship of experienced professionals.</p>
+                    <h3>IT Support &amp; Help Desk</h3>
+                    <p>Benghazi Holding (formerly Brandzo Franchise Partners and Alushibe Holding Group) · July 2026–Present</p>
+                    <p class="experience-details">Prepare, configure, and deliver computers and IT equipment to employees. Troubleshoot routine printer and printing-related issues. Activate and manage user subscriptions and monitor company card usage for IT-related services. Handle subscription and billing issues with external service providers. Troubleshoot Windows issues, install operating systems, and configure devices for users. Prepare IT Department reports covering completed tasks and achievements, and handle departmental correspondence when required. Communicate with external software providers' technical support teams to resolve issues. Provide technical support and guidance to employees on computer and software usage.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div>
+                    <h3>Tatweer Graduate Development Program</h3>
+                    <p>AI &amp; Data Analytics track · Completed in 2026</p>
+                    <p>Selected among 900+ applicants to participate in an intensive 12-week, full-time program offering multiple specialization tracks. Chose the AI and Data Analytics track, working on projects that applied analytical and technical skills.</p>
                 </div>
             </div>
 
             <div class="education-block">
                 <h3>Bachelor's Degree in Information Technology</h3>
-                <p>University of Benghazi (2021 Mar - 2025 Feb)</p>
+                <p>Department of Computer Science · University of Benghazi · March 2021–February 2025</p>
                 <p class="gpa">Graduated with a cumulative GPA of 3.39</p>
             </div>
         </div>
     </section>
 
     <!-- 5. Footer / Contact Section -->
-    <!-- Content for this section is the same as before -->
     <footer id="contact">
         <div class="container">
-            <h2>LET'S BUILD THE FUTURE TOGETHER</h2>
+            <h2>Get in touch</h2>
             <div class="social-links">
-                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abdalati.khalifa.k@gmail.com" target="_blank">Email: abdalati.khalifa.k@gmail.com</a> |
-                <a href="http://linkedin.com/in/abdalati-khalifa" target="_blank">LinkedIn</a> |
-                <a href="https://github.com/Abdalati-k" target="_blank">GitHub</a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abdalati.khalifa.k@gmail.com" target="_blank" rel="noopener noreferrer">Email: abdalati.khalifa.k@gmail.com</a> |
+                <a href="https://linkedin.com/in/abdalati-khalifa" target="_blank" rel="noopener noreferrer">LinkedIn</a> |
+                <a href="https://github.com/Abdalati-k" target="_blank" rel="noopener noreferrer">GitHub</a>
             </div>
         </div>
     </footer>
